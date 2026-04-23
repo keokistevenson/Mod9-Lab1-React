@@ -1,5 +1,20 @@
 import type { UserProfileCardProps } from '../../types';
 
+/**
+ * UserProfileCard Component
+ *
+ * Displays user profile information.
+ *
+ * Example Usage:
+ *
+ * <UserProfileCard user={user} showEmail={true} showRole={false} />
+ * 
+ *  
+ * <UserProfileCard>
+ *   <p>Additional details here</p>
+ * </UserProfileCard>
+ */
+
 // Different parameter used instead of destructuring to demonstrate both approaches to accessing props.
 function UserProfileCard(prop: UserProfileCardProps) {
   return (

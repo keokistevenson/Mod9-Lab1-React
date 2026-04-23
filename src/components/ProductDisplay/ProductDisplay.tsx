@@ -1,5 +1,22 @@
 import type { ProductDisplayProps } from '../../types';
 
+
+
+/**
+ * ProductDisplay Component
+ *
+ * Displays product information.
+ *
+ * Example Usage:
+ *
+ * <ProductDisplay product={product} showDescription={true} showStockStatus={true} />
+ * 
+ *  
+ * <ProductDisplay>
+ *   <p>Additional details here</p>
+ * </ProductDisplay>
+ */
+
 function ProductDisplay({ product, showDescription = false, showStockStatus = false, onAddToCart, children }: ProductDisplayProps) {
     return (
         <div>
