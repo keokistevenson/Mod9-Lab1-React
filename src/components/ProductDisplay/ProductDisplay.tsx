@@ -7,8 +7,12 @@ function ProductDisplay({ product, showDescription = false, showStockStatus = fa
             <h2>{product.name}</h2>
             <p>Price: ${product.price.toFixed(2)}</p>
             {showDescription && <p>{product.description}</p>}
+
+            {/* Informs shoppers whether item is still in stock */}
             <p>Stock: {product.inStock ? "Yes" : "No"}</p>
             {onAddToCart && <button onClick={() => onAddToCart(product.id)}>Add to Cart</button>}
+            
+            {/* Additional details about product and/or promotional content */  }
             {children}
 
         </div>

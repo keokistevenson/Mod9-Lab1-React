@@ -1,6 +1,6 @@
 import type { UserProfileCardProps } from '../../types';
 
-
+// Different parameter used instead of destructuring to demonstrate both approaches to accessing props.
 function UserProfileCard(prop: UserProfileCardProps) {
   return (
     <div>

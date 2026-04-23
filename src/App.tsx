@@ -3,7 +3,7 @@ import './App.css'
 import AlertBox from './components/AlertBox/AlertBox'
 import UserProfileCard from './components/UserProfileCard/UserProfileCard'
 import ProductDisplay from './components/ProductDisplay/ProductDisplay'
-import type { User, Product } from './types';
+import type { User, Product } from './types';  // WHen default export is not used.
 
 
 function App() {
@@ -51,8 +51,6 @@ function App() {
     inStock: false
   };
 
-
-
   return (
     <>
       <AlertBox
@@ -83,15 +81,9 @@ function App() {
         showRole={true}
       />
 
+      {/* Alternative way to pass product props without destructuring. */}
       <ProductDisplay
-        product={{
-          id: rottenVeggies.id,
-          name: rottenVeggies.name,
-          price: rottenVeggies.price,
-          description: rottenVeggies.description,
-          imageUrl: rottenVeggies.imageUrl,
-          inStock: rottenVeggies.inStock
-        }}
+        product={rottenVeggies}
         showDescription={true}
         showStockStatus={true}
         onAddToCart={(productId) => alert(`Added product with ID: ${productId} to cart`)}

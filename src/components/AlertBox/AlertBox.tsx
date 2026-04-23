@@ -6,6 +6,8 @@ function AlertBox({ type, message, onClose, children }: AlertBoxProps) {
     <div>
       <div>
         <strong>{type.toUpperCase()}</strong>
+
+        {/* Main message */}
         <p>{message}</p>
 
         {/* Close button: only shown if onClose prop is provided */}
